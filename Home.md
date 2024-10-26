@@ -18,4 +18,6 @@ Java客户端，用于接入DTM事务
 spring:
   dtm:
     address: http://localhost:36789
+    readTimeout: 10000
+    connectTimeout: 60000
 ```
